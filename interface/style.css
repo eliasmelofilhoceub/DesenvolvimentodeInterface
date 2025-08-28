@@ -1,0 +1,53 @@
+/*Introdução de elementos*/
+body {
+    background-color: rgb(117, 243, 201);
+    border: 5px red solid;
+    margin: auto; /*5px 10px 15px 15px*/
+    padding: 0 auto;
+}
+/*Requisição id*/
+#bodyindex {
+    background-color: antiquewhite;
+
+}
+h3 {
+    text-align: center;
+    color: blue;
+}
+p {
+    color: brown;
+}
+table tr {
+    text-align: center;
+}
+/*Estrutura do Menu*/
+.menu {
+    list-style: none;
+    border: 2px solid black;
+    float: left;
+}
+.menu li {
+    position: relative;
+    float: left;
+    border-right: 2px solid brown;
+}
+.menu li a {
+    color: firebrick;
+    text-decoration: none;
+    padding: 5px 12px;
+    display: block;
+}
+.menu li a:hover {
+    background: yellow;
+    color: aquamarine;
+    box-shadow: 3px 10px red;
+    text-shadow: 5px 2px 5px blue;
+}
+.menu li ul {
+    position: absolute;
+    top: 25px;
+    left: 0px;
+    background-color: aliceblue;
+    display: none;
+}
+
