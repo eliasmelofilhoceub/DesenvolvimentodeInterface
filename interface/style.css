@@ -1,0 +1,112 @@
+/*Importação de Bibliotecas*/
+@import url('https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&display=swap');
+/*Inserção fonte offline*/
+@font-face {
+    font-family: "Bitcount Grid Double";
+    src: url('./Fontes/BitcountGridDouble-Light.ttf');
+}
+/*Introdução de elementos*/
+* {
+    margin: 0 auto;
+    padding: 0;
+}
+body {
+    background-color: rgb(117, 243, 201);
+    border: 5px red solid;
+    margin: auto; /*5px 10px 15px 15px*/
+    padding: 0 auto;
+}
+/*Requisição id*/
+#bodyindex {
+    background-color: antiquewhite;
+    text-align: left;
+    border-width: 10px;
+    margin: 20px auto;
+    border: black solid 1px;
+}
+h3 {
+    text-align: center;
+    color: blue;
+    font-family: "Bitcount Grid Double", system-ui;
+}
+table tr {
+    text-align: center;
+}
+/*Estrutura do Menu*/
+.menu {
+    list-style: none;
+    border: 2px solid black;
+    float: left;
+}
+.menu li {
+    position: relative;
+    float: left;
+    border-right: 2px solid brown;
+}
+.menu li a {
+    color: firebrick;
+    text-decoration: none;
+    padding: 5px 12px;
+    display: block;
+}
+.menu li a:hover {
+    background: yellow;
+    color: aquamarine;
+    box-shadow: 3px 10px red;
+    text-shadow: 5px 2px 5px blue;
+}
+.menu li ul {
+    position: absolute;
+    top: 25px;
+    left: 0px;
+    background-color: aliceblue;
+    display: none;
+}
+.menu li:hover ul {
+    display: block;
+}
+.menu li ul li {
+    border: 1px solid brown;
+    display: block;
+    width: 100px;
+}
+/*Estrutura do Rodapé*/
+.rodape {
+    background-color: black;
+    color: white;
+    height: auto;
+    width: 100%;
+    font-size: 11px;
+    font-family: "Epunda Slab", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+.rodape a {
+    text-decoration: none;
+    color: white;
+    margin-bottom: 5px;
+}
+.rodape-div {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: auto;
+    align-items: stretch;
+    padding: 60px 10px 40px 10px;
+}
+.rodape-div-1, .rodape-div-2, .rodape-div-3, .rodape-div-4 {
+    display: flex;
+    width: calc(100% / 4 - 20px);
+    padding: 10px;
+}
+.rodape span {
+    color: bisque;
+}
+.rodape-direitos {
+    width: calc(100% - 20px);
+    background-color: aquamarine;
+    padding: 10px;
+    margin: 0px;
+    text-align: center;
+}
